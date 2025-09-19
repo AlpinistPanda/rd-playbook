@@ -12,17 +12,17 @@ project:
 site:
   template: book-theme
   nav:
-    - docs/index.md
-    - docs/01-introduction.md
-    - docs/02-ideation.md
-    - docs/03-project-management.md
-    - docs/04-version-control.md
-    - docs/05-github-projects.md
-    - docs/06-scoping-planning.md
-    - docs/07-reproducibility.md
-    - docs/08-case-study.md
-    - docs/09-resources.md
-    - docs/10-assignments.md
+    - index.md
+    - 01-introduction.md
+    - 02-ideation.md
+    - 03-scoping-planning.md
+    - 04-project-management.md
+    - 05-version-control.md
+    - 06-github-projects.md
+    - 07-reproducibility.md
+    - 08-case-study.md
+    - 09-resources.md
+    - 10-assignments.md
 
 # =====================================
 # Optional settings

@@ -10,7 +10,7 @@ students, early-career researchers, educators, and practitioners who want to str
 
 ---
 
-## 📖 Contents
+## Contents
 
 - Project management fundamentals for research
 - Software development practices (Git, GitHub, version control)
@@ -21,7 +21,7 @@ students, early-career researchers, educators, and practitioners who want to str
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Preview locally
 
