@@ -1,0 +1,51 @@
+# =====================================
+# The R&D Playbook - mystmd config
+# =====================================
+
+project:
+  title: "The R&D Playbook"
+  subtitle: "From Idea to Impact in Research and Development"
+  author: "Community Contributors"
+  license: CC-BY-4.0
+  version: "0.1.0"
+
+site:
+  template: book-theme
+  nav:
+    - docs/index.md
+    - docs/01-introduction.md
+    - docs/02-ideation.md
+    - docs/03-project-management.md
+    - docs/04-version-control.md
+    - docs/05-github-projects.md
+    - docs/06-scoping-planning.md
+    - docs/07-reproducibility.md
+    - docs/08-case-study.md
+    - docs/09-resources.md
+    - docs/10-assignments.md
+
+# =====================================
+# Optional settings
+# =====================================
+
+# Repository info (used for "Edit on GitHub" links)
+github:
+  user: "<your-username>"
+  repo: "rd-playbook"
+  branch: "main"
+
+# Theme options
+theme:
+  light: default
+  dark: default
+  logo: "" # path to logo if you have one (e.g., docs/_static/logo.png)
+  favicon: "" # path to favicon
+
+# Execution options (disable notebooks execution by default)
+execute:
+  execute_notebooks: "off"
+
+# Output options
+formats:
+  - html
+  - pdf
