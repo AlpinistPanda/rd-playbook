@@ -5,7 +5,7 @@
 project:
   title: "The R&D Playbook"
   subtitle: "From Idea to Impact in Research and Development"
-  author: "Community Contributors"
+  author: "Özgün Balaban"
   license: CC-BY-4.0
   version: "0.1.0"
 
@@ -30,7 +30,7 @@ site:
 
 # Repository info (used for "Edit on GitHub" links)
 github:
-  user: "<your-username>"
+  user: "ozgunbalaban@yahoo.com"
   repo: "rd-playbook"
   branch: "main"
 
